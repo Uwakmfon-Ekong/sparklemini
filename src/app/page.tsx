@@ -380,9 +380,9 @@ export default function SparkeMini() {
               }}
             >
               <span className="inline-block px-8">SPARKLE-MINI</span>
+              {/* <span className="inline-block px-8">SPARKLE-MINI</span>
               <span className="inline-block px-8">SPARKLE-MINI</span>
-              <span className="inline-block px-8">SPARKLE-MINI</span>
-              <span className="inline-block px-8">SPARKLE-MINI</span>
+              <span className="inline-block px-8">SPARKLE-MINI</span> */}
             </div>
             <div
               className="absolute top-3/4 whitespace-nowrap animate-scroll"
@@ -394,9 +394,9 @@ export default function SparkeMini() {
               }}
             >
               <span className="inline-block px-8">SPARKLE-MINI</span>
+              {/* <span className="inline-block px-8">SPARKLE-MINI</span>
               <span className="inline-block px-8">SPARKLE-MINI</span>
-              <span className="inline-block px-8">SPARKLE-MINI</span>
-              <span className="inline-block px-8">SPARKLE-MINI</span>
+              <span className="inline-block px-8">SPARKLE-MINI</span> */}
             </div>
           </div>
 
@@ -441,7 +441,7 @@ export default function SparkeMini() {
               style={{ animationDelay: "0.2s" }}
             >
               <h1
-                className="gradient-text text-4xl sm:text-6xl lg:text-8xl font-black mb-2 sm:mb-4 animate-glow"
+                className=" text-4xl sm:text-6xl lg:text-8xl font-black mb-2 sm:mb-4 animate-glow"
                 style={{ fontFamily: "Orbitron" }}
               >
                 SPARKLE-MINI
