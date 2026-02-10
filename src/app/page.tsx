@@ -198,9 +198,9 @@ export default function SparkeMini() {
               <div className="absolute inset-0 -m-8 sm:-m-16 bg-gradient-to-r from-yellow-400 via-pink-400 to-purple-600 rounded-full blur-2xl opacity-40 group-hover:opacity-60 transition-opacity duration-500"></div>
 
               {/* Main unicorn container */}
-              <div className="relative w-64 h-64 sm:w-80 sm:h-80 md:w-96 md:h-96 rounded-full overflow-hidden shadow-2xl group-hover:scale-105 transition-transform duration-500">
+              <div className="relative rounded-full bg-transparent w-64 h-64 sm:w-80 sm:h-80 md:w-96 md:h-96  overflow-hidden shadow-2xl group-hover:scale-105 transition-transform duration-500">
                 <img
-                  src="/unicorn.png"
+                  src="/introunicorn.png"
                   alt="Sparkle-mini"
                   className="w-full h-full object-cover"
                   style={parallaxOffset(0.02)}
@@ -463,10 +463,10 @@ export default function SparkeMini() {
                 unicorn on a cosmic journey, now ready to dazzle the crypto
                 world! With a{" "}
                 <span className="font-bold text-pink-400">glittering</span>{" "}
-                presence and a{" "}
-                <span className="font-bold text-purple-400">sparkling</span>{" "}
-                personality, Sparkle-mini is here to bring magic and fun to your
-                portfolio. Join the adventure and let the magic unfold!
+                presence and an{" "}
+                <span className="font-bold text-purple-400">unforgettable</span>{" "}
+                personality, Sparkle-mini brings wonder, fun, and excitement to
+                your portfolio. Join the adventure and watch the story unfold.
               </p>
 
               <div className="flex flex-col sm:flex-row gap-4 mt-4 sm:mt-8 w-full sm:w-auto">
@@ -497,10 +497,8 @@ export default function SparkeMini() {
             >
               <div className="relative group">
                 {/* Glowing aura - now more spread out without tight containment */}
-                
 
                 {/* <div className="absolute inset-0 -m-32 bg-gradient-to-br from-pink-500 via-purple-500 to-cyan-500 blur-3xl opacity-40"></div> */}
-
 
                 {/* Main image - NO BORDER/FRAME, just the character */}
                 <div className="relative w-full lg:w-[600px] mt-10 lg:-mt-20">
@@ -536,7 +534,7 @@ export default function SparkeMini() {
                     className="absolute -top-8 -left-8 text-4xl animate-float"
                     style={{ animationDelay: "0s" }}
                   >
-                    ✨
+                    🦄
                   </div>
                   <div
                     className="absolute -top-4 -right-8 text-3xl animate-float"
@@ -554,7 +552,7 @@ export default function SparkeMini() {
                     className="absolute -bottom-4 -right-8 text-3xl animate-float"
                     style={{ animationDelay: "1.5s" }}
                   >
-                    ✨
+                    🪄
                   </div>
                 </div>
               </div>
