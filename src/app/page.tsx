@@ -198,7 +198,7 @@ export default function SparkeMini() {
               <div className="absolute inset-0 -m-8 sm:-m-16 bg-gradient-to-r from-yellow-400 via-pink-400 to-purple-600 rounded-full blur-2xl opacity-40 group-hover:opacity-60 transition-opacity duration-500"></div>
 
               {/* Main unicorn container */}
-              <div className="relative rounded-full bg-transparent w-64 h-64 sm:w-80 sm:h-80 md:w-96 md:h-96  overflow-hidden shadow-2xl group-hover:scale-105 transition-transform duration-500">
+              <div className="relative rounded-full bg-transparent w-64 h-64 sm:w-80 sm:h-80 md:w-96 md:h-96 overflow-hidden shadow-2xl group-hover:scale-105 transition-transform duration-500">
                 <img
                   src="/introunicorn.png"
                   alt="Sparkle-mini"
@@ -425,7 +425,7 @@ export default function SparkeMini() {
                 BUY $SPARKLE-MINI
               </a>
               <a
-                href="#"
+                href="https://x.com/OnCoin61922"
                 className="px-4 sm:px-6 py-2 sm:py-3 glass-morphism text-white rounded-lg font-semibold hover-lift text-sm sm:text-base"
               >
                 𝕏
