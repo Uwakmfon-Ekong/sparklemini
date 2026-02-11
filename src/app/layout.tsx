@@ -13,11 +13,40 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
+
+  metadataBase: new URL("https://sparkle-mini.xyz"),
   title: "SparkleMini - The Mystical Unicorn of Crypto",
   description: "Join the magical journey of SparkleMini, the mystical unicorn of crypto!",
-  icons: {
-    icon: "/sparkle.jpg",
+ icons: {
+  icon: [
+    { url: "/unicorn.png", sizes: "32x32", type: "image/png" },
+  ],
+},
+openGraph: {
+    title: "SparkleMini - The Mystical Unicorn of Crypto",
+    description:
+      "Join the magical journey of SparkleMini, the mystical unicorn of crypto!",
+    url: "https://sparkle-mini.xyz",
+    siteName: "SparkleMini",
+    images: [
+      {
+        url: "/unicorn.png",
+        width: 1200,
+        height: 630,
+        alt: "SparkleMini OG Image",
+      },
+    ],
+    type: "website",
   },
+
+  twitter: {
+    card: "summary_large_image",
+    title: "SparkleMini - The Mystical Unicorn of Crypto",
+    description:
+      "Join the magical journey of SparkleMini, the mystical unicorn of crypto!",
+    images: ["/unicorn.png"],
+  },
+
 };
 
 export default function RootLayout({
